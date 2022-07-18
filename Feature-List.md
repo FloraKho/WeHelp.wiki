@@ -18,8 +18,8 @@
 
 ## # Feature 4: User Profile
 * Users have the ability to change their profile picture on the profile page.
-* Users have the ability to view their own businesses on the profile page and will be able to redirect to modification page for their businesses.
-* Users have the ability to view their own reviews on the profile page and will be able to redirect to modification page for their reviews.
+* Users have the ability to view their own businesses on the profile page and will be able to redirect to the modification page for their businesses.
+* Users have the ability to view their own reviews on the profile page and will be able to redirect to the modification page for their reviews.
 
 
 
