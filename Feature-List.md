@@ -16,10 +16,7 @@
 * Users have the ability to search for a business by typing the keyword on the search bar.
 * Users have the ability to filter businesses by selecting the category on the filter bar.
 
-## # Feature 4: User Profile
-* Users have the ability to change their profile picture on the profile page.
-* Users have the ability to view their own businesses on the profile page and will be able to redirect to the modification page for their businesses.
-* Users have the ability to view their own reviews on the profile page and will be able to redirect to the modification page for their reviews.
+
 
 
 
