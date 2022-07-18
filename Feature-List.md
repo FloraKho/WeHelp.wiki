@@ -9,9 +9,6 @@
 * Users have the ability to create, read, edit and delete their own businesses.
 
 ## # Feature 2: Reviews
-* Users have the ability to create, read, edit and delete their own reviews.
-
-## # Feature 3: Reviews / ratings
 * Users have the ability to view the reviews and ratings for a business.
 * Users have the ability to create, read, edit and delete their own reviews and ratings for a business.
 
