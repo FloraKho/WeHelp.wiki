@@ -23,7 +23,7 @@
 | state           | varchar(255) | not null              |
 | zipCode         | varchar(30)  | not null              |
 | phone           | varchar(50)  |                       |
-| prince_range($) | varchar(50)  | not null              |
+| price_range($) | varchar(50)  | not null              |
 | start_time      | date         | not null              |
 | end_time        | date         | not null              |
 | latitude        | decimal      | not null              |
