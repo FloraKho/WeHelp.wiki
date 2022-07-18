@@ -1,3 +1,13 @@
+## Navigation Bar
+> * Logo
+> * Search/Filter
+> * About-us
+> * Demo user
+> * Login/Signup (for logged out user)
+> * Logout (for logged in user)
+
+
+
 ## Home Page '/'
 This page displays the splash page.\
 **Link:**
@@ -38,5 +48,5 @@ This page displays a review's detail that was posted by the logged in user.\
 > * PUT /reviews/:id
 > * DELETE /reviews/:id
 
-## Search/Filter
+
 ## Map
