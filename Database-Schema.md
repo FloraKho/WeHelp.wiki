@@ -30,8 +30,7 @@
 | phone           | varchar(50)  | not null              |
 | website         | varchar(255) | not null              |
 | price_range($)  | varchar(50)  | not null              |
-| start_time      | date         | not null              |
-| end_time        | date         | not null              |
+| business_hours  | string       | not null              |
 | latitude        | decimal      | not null              |
 | longitude       | decimal      | not null              |
 | createdAt       | timeStamp    | not null              |
