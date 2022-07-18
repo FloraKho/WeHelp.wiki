@@ -32,3 +32,18 @@
 | updatedAt       | timeStamp    | not null              |
 
 * `userId` references `Users` table
+
+
+# Reviews
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | primary key, not null |
+| userId      | integer   | foreign key, not null |
+| businessId  | integer   | foreign key, not null |
+| rating      | integer   | not null              |
+| content     | text      | not null              |
+| createdAt   | timeStamp | not null              |
+| updatedAt   | timeStamp | not null              |
+
+* `userId` references `Users` table
+* `businessId` references `Business` table
