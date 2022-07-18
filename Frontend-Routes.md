@@ -3,7 +3,7 @@ This page displays the splash page.\
 **Link:**
 > * /login
 > * /signup
-> * /listings
+> * /businesses
 
 # Business
 # Review
