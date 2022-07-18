@@ -16,6 +16,8 @@
 * Users have the ability to search for a business by typing the keyword on the search bar.
 * Users have the ability to filter businesses by selecting the category on the filter bar.
 
+## # Feature 4: Map
+* Users have the ability to view the location of the business on google map.
 
 
 
