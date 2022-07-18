@@ -17,4 +17,9 @@
 
 
 # Review
+* `GET /api/reviews/businesses/:businessId` - get all reviews for a specific business
+* `POST /api/reviews` - write a review for a business
+* `PUT /api/reviews/:reviewId` - edit a review (user only)
+* `DELETE /api/reviews/:reviewId` - delete a review (user only)
+
 
