@@ -1,3 +1,8 @@
+
+<img width="779" alt="Screen Shot 2022-07-18 at 14 59 02" src="https://user-images.githubusercontent.com/91162637/179624608-18e01d53-e039-44c7-9aa7-609d526fae59.png">
+
+[Link](https://drawsql.app/pepperdine/diagrams/wehelp#)
+
 # Users
 | column name    | data type    | details               |
 |----------------|--------------|-----------------------|
@@ -47,3 +52,4 @@
 
 * `userId` references `Users` table
 * `businessId` references `Business` table
+
