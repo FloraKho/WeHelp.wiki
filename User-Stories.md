@@ -64,3 +64,29 @@
 * As a logged-in user, I want to be able to:
   * When I'm on `/business/:businessId`
     * Delete my business, if it is no longer operating
+
+# Reviews
+
+## Create Reviews
+
+- When I'm on `/business/:businessId`
+    * I want to add a review to a business
+      * So that I can share my opinion on a specific store
+
+## View Reviews
+- When I'm on `/business/:businessId`
+    * I want to view a specific business's reviews
+      - So I can view other users' opinions on the store
+
+## Update Reviews
+
+* When I'm on `/business/:businessId`
+    * Edit my reviews
+      * So I can fix issues with my original review OR change my opinion about the store
+
+## Delete Reviews
+
+ * When I'm on `/business/:businessId`
+    * Delete my review(s)
+      * So I can rescind my opinion about a store
+
