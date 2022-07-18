@@ -1,6 +1,6 @@
 # User
-* POST /api/users - sign up a new user
-* GET /api/users/:userId - display user's profile
+* `POST /api/users` - sign up a new user
+* `GET /api/users/:userId` - display user's profile
 
 # Session
 * `POST /api/session` - log in to user's account
