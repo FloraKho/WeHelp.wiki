@@ -1,6 +1,5 @@
 
-<img width="779" alt="Screen Shot 2022-07-18 at 14 59 02" src="https://user-images.githubusercontent.com/91162637/179624608-18e01d53-e039-44c7-9aa7-609d526fae59.png">
-
+<img width="1065" alt="Screen Shot 2022-07-18 at 15 59 21" src="https://user-images.githubusercontent.com/91162637/179630975-9a542f15-8b65-42ef-8248-03412b5a9fa3.png">
 [Link](https://drawsql.app/pepperdine/diagrams/wehelp#)
 
 # Users
@@ -27,8 +26,9 @@
 | city            | varchar(255) | not null              |
 | state           | varchar(255) | not null              |
 | zipCode         | varchar(30)  | not null              |
-| phone           | varchar(50)  |                       |
-| price_range($) | varchar(50)  | not null              |
+| phone           | varchar(50)  | not null              |
+| website         | varchar(255) | not null              |
+| price_range($)  | varchar(50)  | not null              |
 | start_time      | date         | not null              |
 | end_time        | date         | not null              |
 | latitude        | decimal      | not null              |
