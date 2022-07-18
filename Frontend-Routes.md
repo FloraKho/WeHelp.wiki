@@ -5,9 +5,8 @@ This page displays the splash page.\
 > * /signup
 > * /businesses
 
-
 ## Businesses Page '/businesses'
-This page displays all the Businesses.\
+This page displays all the businesses.\
 **Link:**
 > * /businesses/:id
 
@@ -16,12 +15,12 @@ This page displays a business posting form and allows user to post a business.\
 **API:**
 > * POST /businesses/new
 
-## User Business Detail Page '/businesses/:id'\
+## User Business Detail Page '/businesses/:id'
+This page displays a business's details that was posted by the logged in user.\
 **API:**
 > * PUT /businesses/:id
 > * DELETE /businesses/:id
 > * POST /reviews
-
 
 ## User Review Page '/users/reviews'
 This page displays all the reviews that were posted by the logged in user.\
@@ -31,10 +30,13 @@ This page displays all the reviews that were posted by the logged in user.\
 > * PUT /reviews/:id
 > * DELETE /reviews/:id
 
-## User Review Detail Page '/reviews/:id'\
+## User Review Detail Page '/reviews/:id'
+This page displays a review's detail that was posted by the logged in user.\
 **Link:**
 > * /user/reviews
-
 **API:**
 > * PUT /reviews/:id
 > * DELETE /reviews/:id
+
+## Search/Filter
+## Map
