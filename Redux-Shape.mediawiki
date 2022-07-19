@@ -14,7 +14,6 @@
             name,
             description,
             category,
-            bussiness_img,
             address,
             city,
             state,
@@ -26,6 +25,12 @@
             latitude,
             longitude
         }
+    },
+    ImgState: {
+        ImgId: {
+            id,
+            businessId
+        },
     },
     reviewState: {
         reviewId: {
