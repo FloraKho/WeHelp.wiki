@@ -23,7 +23,7 @@ This page displays all the businesses.\
 ## Business Posting Page '/businesses/new'
 This page displays a business posting form and allows user to post a business.\
 **API:**
-> * POST /businesses/new
+> * POST /businesses
 
 ## User Business Detail Page '/businesses/:id'
 This page displays a business's details that was posted by the logged in user.\
