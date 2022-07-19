@@ -41,7 +41,7 @@
 ## Create New Business
 
 * As a logged-in user, I want to be able to:
-  * When I'm on `/business/new`
+  * When I'm on `/businesses/new`
     * Create a new business
       * So that I can list a new business on WeHelp (i.e. restaurants and boba milk tea shops)
     * Display the customers the map around the business
@@ -50,45 +50,45 @@
 ## View Business
 
 * As a logged-in/logged-out user, I want to be able to:
-  * When I'm on `/business/:businessId`
+  * When I'm on `/businesses/:businessId`
     * View all the businesses
     * View map of the businesses
       
 ## Updating Business
 
 * As a logged-in user, I want to be able to:
-  * When I'm on `/business/:businessId`
+  * When I'm on `/businesses/:businessId`
     * I can edit my business name, description and etc
       * So I can keep my business up-to-date
 
 ## Deleting Business
 
 * As a logged-in user, I want to be able to:
-  * When I'm on `/business/:businessId`
+  * When I'm on `/businesses/:businessId`
     * Delete my business, if it is no longer operating
 
 # Reviews
 
 ## Create Reviews
 
-- When I'm on `/business/:businessId`
+- When I'm on `/businesses/:businessId`
     * I want to add a review to a business
       * So that I can share my opinion on a specific store
 
 ## View Reviews
-- When I'm on `/business/:businessId`
+- When I'm on `/businesses/:businessId`
     * I want to view a specific business's reviews
       - So I can view other users' opinions on the store
 
 ## Update Reviews
 
-* When I'm on `/business/:businessId`
+* When I'm on `/businesses/:businessId`
     * Edit my reviews
       * So I can fix issues with my original review OR change my opinion about the store
 
 ## Delete Reviews
 
- * When I'm on `/business/:businessId`
+ * When I'm on `/businesses/:businessId`
     * Delete my review(s)
       * So I can rescind my opinion about a store
 
