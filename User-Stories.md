@@ -16,7 +16,7 @@
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
   * When I'm on the `/login` page:
     * I would like to be able to enter my email and password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the lob-up form.
+    * I would like the website to log me in upon successful completion of the log-up form.
       * So that I can seamlessly access the site's functionality
 * When I enter invalid data on the log-up form:
   * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
@@ -44,6 +44,7 @@
   * When I'm on `/business/new`
     * Create a new business
       * So that I can list a new business on WeHelp (i.e. restaurants and boba milk tea shops)
+    * Display the customers the map around the business
 * A logged-out user cannot create a new business
 
 ## View Business
@@ -51,6 +52,7 @@
 * As a logged-in/logged-out user, I want to be able to:
   * When I'm on `/business/:businessId`
     * View all the businesses
+    * View map of the businesses
       
 ## Updating Business
 
