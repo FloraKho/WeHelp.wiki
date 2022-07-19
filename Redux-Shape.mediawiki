@@ -1,0 +1,39 @@
+
+ store = {
+    session: {
+        id,
+        username,
+        email,
+        hashedPassword,
+        profilePic,
+    },
+    Businesses: {
+        BusinessesId: {
+            id,
+            userId,
+            name,
+            description,
+            category,
+            bussiness_img,
+            address,
+            city,
+            state,
+            zipCode,
+            phone,
+            website,
+            price_range($),
+            business_hours,
+            latitude,
+            longitude
+        }
+    },
+    reviews: {
+        reviewId: {
+            id,
+            userId,
+            businessId,
+            rating,
+            content
+        },
+    }
+ }
