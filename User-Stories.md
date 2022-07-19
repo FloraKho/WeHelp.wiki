@@ -35,6 +35,7 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to `/`.
       * So that I can easily log out to keep my information secure.
+  * User will be logged out after one week
 
 # Business
 
@@ -51,7 +52,7 @@
 
 * As a logged-in/logged-out user, I want to be able to:
   * When I'm on `/businesses/:businessId`
-    * View all the businesses
+    * View the individual businesses detailed information
     * View map of the businesses
       
 ## Updating Business
@@ -71,24 +72,24 @@
 
 ## Create Reviews
 
-- When I'm on `/businesses/:businessId`
+- As a logged-in user, When I'm on `/businesses/:businessId`
     * I want to add a review to a business
       * So that I can share my opinion on a specific store
 
 ## View Reviews
-- When I'm on `/businesses/:businessId`
+- As a logged-in/logged-out user, When I'm on `/businesses/:businessId`
     * I want to view a specific business's reviews
       - So I can view other users' opinions on the store
 
 ## Update Reviews
 
-* When I'm on `/businesses/:businessId`
+* As a logged-in user, When I'm on `/businesses/:businessId`
     * Edit my reviews
       * So I can fix issues with my original review OR change my opinion about the store
 
 ## Delete Reviews
 
- * When I'm on `/businesses/:businessId`
+ * As a logged-in user, When I'm on `/businesses/:businessId`
     * Delete my review(s)
       * So I can rescind my opinion about a store
 
