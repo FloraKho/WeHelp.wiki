@@ -15,8 +15,8 @@ This page displays the splash page.\
 > * /signup
 > * /businesses
 
-## Businesses Page '/businesses'
-This page displays all the businesses.\
+## Businesses Page '/businesses' 
+This page displays all the businesses based on research.\
 **Link:**
 > * /businesses/:id
 
