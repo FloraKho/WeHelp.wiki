@@ -1,5 +1,5 @@
 
-<img width="1065" alt="Screen Shot 2022-07-18 at 15 59 21" src="https://user-images.githubusercontent.com/91162637/179630975-9a542f15-8b65-42ef-8248-03412b5a9fa3.png">
+<img width="1096" alt="Screen Shot 2022-07-19 at 11 07 36" src="https://user-images.githubusercontent.com/91162637/179819306-0e3eda17-38a6-41df-ae1f-be14cec971ef.png">
 
 [Link](https://drawsql.app/pepperdine/diagrams/wehelp#)
 
@@ -22,7 +22,6 @@
 | name            | varchar(50)  | not null              |
 | description     | text         | not null              |
 | category        | varchar(50)  | not null              |
-| bussiness_img   | varchar(255) | not null              |
 | address         | varchar(255) | not null              |
 | city            | varchar(255) | not null              |
 | state           | varchar(255) | not null              |
@@ -37,6 +36,18 @@
 | updatedAt       | timeStamp    | not null              |
 
 * `userId` references `Users` table
+
+
+# Business_images
+| column name | data type    | details               |
+|-------------|--------------|-----------------------|
+| id          | integer      | primary key, not null |
+| businessId  | integer      | foreign key, not null |
+| img_url     | varchar(255) | not null              |
+| createdAt   | timeStamp    | not null              |
+| updatedAt   | timeStamp    | not null              |
+
+* `businessId` references `Business` table
 
 
 # Reviews
