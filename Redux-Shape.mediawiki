@@ -1,13 +1,13 @@
 
  store = {
-    session: {
+    userState: {
         id,
         username,
         email,
         hashedPassword,
         profilePic,
     },
-    Businesses: {
+    BizState: {
         BusinessesId: {
             id,
             userId,
@@ -27,7 +27,7 @@
             longitude
         }
     },
-    reviews: {
+    reviewState: {
         reviewId: {
             id,
             userId,
