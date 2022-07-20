@@ -93,3 +93,12 @@
     * Delete my review(s)
       * So I can rescind my opinion about a store
 
+# Search
+
+* As a logged-in/logged-out user, when I'm on the home page
+  * Search according to the restaurant name, and get the related results back
+
+# Map
+
+* As a logged-in/logged-out user, when I'm on the individual business page `/businesses/:businessId`
+  * I will see the map displayed on the page.
