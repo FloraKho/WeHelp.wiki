@@ -1,5 +1,5 @@
 
-<img width="1096" alt="Screen Shot 2022-07-19 at 11 07 36" src="https://user-images.githubusercontent.com/91162637/179819306-0e3eda17-38a6-41df-ae1f-be14cec971ef.png">
+<img width="1306" alt="Screen Shot 2022-07-20 at 10 40 39" src="https://user-images.githubusercontent.com/91162637/180047397-e632c947-3ea9-42cf-b57f-0cdfbc47a508.png">
 
 [Link](https://drawsql.app/pepperdine/diagrams/wehelp#)
 
