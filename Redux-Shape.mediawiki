@@ -29,7 +29,9 @@
     ImgState: {
         ImgId: {
             id,
-            businessId
+            businessId,
+            img_URL
+
         },
     },
     reviewState: {
