@@ -9,7 +9,7 @@
 * `Get /api/demouser` - log in as demo user
 
 # Business
-* `GET /api/businesses` - read a list of businesses based on the search
+* `GET /api/businesses` - read all businesses
 * `GET /api/businesses/:businessId` - read a specific business information
 * `POST /api/businesses` - create a new business
 * `PUT /api/businesses/:businessId` - update business information
